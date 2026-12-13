@@ -1,2 +1,175 @@
-:root{--paper:#faf8f2;--ink:#142e32;--teal:#006c64;--line:#c5d1cb}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Segoe UI",Arial,sans-serif}header{height:82px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:14px}.brand{font:bold 34px Georgia,serif;color:var(--ink);text-decoration:none}.brand span,h1 span{color:var(--teal)}main{max-width:960px;margin:56px auto;padding:0 32px 64px}small{font:bold 12px Consolas,monospace;letter-spacing:2px;color:var(--teal)}h1,h2{font-family:Georgia,serif;letter-spacing:-.04em;font-weight:normal}h1{font-size:clamp(46px,7vw,86px);margin:10px 0;line-height:1.05}h2{font-size:32px;line-height:1.2;margin:25px 0 12px}.lede{font-size:21px;max-width:660px;color:#455b5a;margin:16px 0 34px}.panel{background:#e6eee7;border:1px solid var(--line);border-top:4px solid var(--teal);padding:26px 32px;margin:25px 0}.panel h2{margin-top:0}.grid,.metrics,nav{display:flex;flex-wrap:wrap;gap:18px}label{font-weight:600;display:block;flex:1 1 190px;margin:8px 0}input,select,button{font:inherit;padding:10px 13px;border-radius:4px}input,select{display:block;width:100%;background:var(--paper);border:1px solid #8da19b;margin:6px 0}button{border:0;background:var(--teal);color:white;margin-top:15px;cursor:pointer;font-weight:600}button:disabled{opacity:.65}details{border-bottom:1px solid var(--line);padding:13px 0}summary{cursor:pointer}em,.foot{font-size:14px;color:#4c6360}em{margin-left:8px}.metrics{margin:20px 0}.metrics div{min-width:160px}.metrics b{display:block;font:36px Georgia,serif}a{color:var(--teal)}nav{margin:25px 0}input:focus,button:focus,summary:focus{outline:3px solid #da9d48;outline-offset:2px}@media(max-width:600px){header{height:64px}main{margin:32px auto;padding:0 18px 40px}.panel{padding:20px}.grid{gap:4px}}
-
+:root {
+  --paper: #faf8f2;
+  --ink: #142e32;
+  --teal: #006c64;
+  --line: #c5d1cb;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    16px/1.55 "Segoe UI",
+    Arial,
+    sans-serif;
+}
+header {
+  height: 82px;
+  padding: 0 7vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.brand {
+  font:
+    bold 34px Georgia,
+    serif;
+  color: var(--ink);
+  text-decoration: none;
+}
+.brand span,
+h1 span {
+  color: var(--teal);
+}
+main {
+  max-width: 960px;
+  margin: 56px auto;
+  padding: 0 32px 64px;
+}
+small {
+  font:
+    bold 12px Consolas,
+    monospace;
+  letter-spacing: 2px;
+  color: var(--teal);
+}
+h1,
+h2 {
+  font-family: Georgia, serif;
+  letter-spacing: -0.04em;
+  font-weight: normal;
+}
+h1 {
+  font-size: clamp(46px, 7vw, 86px);
+  margin: 10px 0;
+  line-height: 1.05;
+}
+h2 {
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 25px 0 12px;
+}
+.lede {
+  font-size: 21px;
+  max-width: 660px;
+  color: #455b5a;
+  margin: 16px 0 34px;
+}
+.panel {
+  background: #e6eee7;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  padding: 26px 32px;
+  margin: 25px 0;
+}
+.panel h2 {
+  margin-top: 0;
+}
+.grid,
+.metrics,
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+label {
+  font-weight: 600;
+  display: block;
+  flex: 1 1 190px;
+  margin: 8px 0;
+}
+input,
+select,
+button {
+  font: inherit;
+  padding: 10px 13px;
+  border-radius: 4px;
+}
+input,
+select {
+  display: block;
+  width: 100%;
+  background: var(--paper);
+  border: 1px solid #8da19b;
+  margin: 6px 0;
+}
+button {
+  border: 0;
+  background: var(--teal);
+  color: white;
+  margin-top: 15px;
+  cursor: pointer;
+  font-weight: 600;
+}
+button:disabled {
+  opacity: 0.65;
+}
+details {
+  border-bottom: 1px solid var(--line);
+  padding: 13px 0;
+}
+summary {
+  cursor: pointer;
+}
+em,
+.foot {
+  font-size: 14px;
+  color: #4c6360;
+}
+em {
+  margin-left: 8px;
+}
+.metrics {
+  margin: 20px 0;
+}
+.metrics div {
+  min-width: 160px;
+}
+.metrics b {
+  display: block;
+  font:
+    36px Georgia,
+    serif;
+}
+a {
+  color: var(--teal);
+}
+nav {
+  margin: 25px 0;
+}
+input:focus,
+button:focus,
+summary:focus {
+  outline: 3px solid #da9d48;
+  outline-offset: 2px;
+}
+@media (max-width: 600px) {
+  header {
+    height: 64px;
+  }
+  main {
+    margin: 32px auto;
+    padding: 0 18px 40px;
+  }
+  .panel {
+    padding: 20px;
+  }
+  .grid {
+    gap: 4px;
+  }
+}

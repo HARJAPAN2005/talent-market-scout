@@ -7,6 +7,7 @@ import re
 from typing import Literal
 
 from pydantic import BaseModel, Field
+from .source import SalaryRange
 
 SKILLS = {
     "PostgreSQL": ["Postgres", "PostgreSQL"],
@@ -137,6 +138,7 @@ class Evidence(BaseModel):
     published: date
     disclosed: bool
     annual_midpoint: float | None
+    source_range: SalaryRange | None = None
     skills: list[str]
 
 
@@ -199,7 +201,7 @@ def report(s, skills, errors):
     share = f"{100*disclosed/n:.0f}%" if n else "unavailable"
     insights.append(
         insight(
-            f"Structured base pay disclosed in {disclosed}/{n} postings (share {share}).",
+            f"Recognisable base pay disclosed in {disclosed}/{n} postings (share {share}).",
             rows,
         )
     )
