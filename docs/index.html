@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Scout · Demo walkthrough</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #faf8f2; color: #142e32; font: 17px/1.6 "Segoe UI", sans-serif; }
+    main { max-width: 1040px; margin: auto; padding: 42px 24px; }
+    header, nav { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    header { justify-content: space-between; border-bottom: 1px solid #b8c9c1; padding-bottom: 12px; }
+    header strong { font: bold 28px Georgia,serif; }
+    h1 { font: normal clamp(36px,6vw,66px)/1.05 Georgia,serif; letter-spacing: -.045em; margin: 36px 0 12px; }
+    p { margin: 0 0 20px; color: #415c5b; }
+    video { width: 100%; aspect-ratio: 16/10; display: block; background: #142e32; border: 1px solid #b8c9c1; }
+    nav { margin-top: 16px; }
+    a { color: #00675e; text-underline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><strong>◒ Scout</strong><span>Talent market research</span></header>
+    <h1>Demo walkthrough</h1>
+    <p>Follow a hiring request from clarification to a brief backed by employer postings.</p>
+    <video controls playsinline preload="metadata" poster="scout.png">
+      <source src="walkthrough.mp4" type="video/mp4">
+      <track kind="captions" src="captions.vtt" srclang="en" label="English">
+      <a href="walkthrough.mp4">Download the walkthrough</a>
+    </video>
+    <nav aria-label="Review materials">
+      <a href="architecture.pdf">One-page architecture note</a>
+      <a href="https://github.com/HARJAPAN2005/talent-market-scout">Source and sample briefs</a>
+      <a href="walkthrough.mp4" download>Download video</a>
+    </nav>
+  </main>
+</body>
+</html>

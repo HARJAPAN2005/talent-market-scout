@@ -1,0 +1,544 @@
+{
+  "summary": "The panel returned 14 distinct Software Engineer postings for San Francisco across 2 employers. Across 14 comparable ranges, the median advertised base midpoint was USD 255,000 per year.",
+  "insights": [
+    {
+      "finding": "4 of 14 postings were published or refreshed in the last 30 days.",
+      "confidence": "Medium",
+      "postings": 14,
+      "evidence": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "P008",
+        "P009",
+        "P010",
+        "P011",
+        "P012",
+        "P013",
+        "P014"
+      ]
+    },
+    {
+      "finding": "Notion accounts for 10 matched postings.",
+      "confidence": "Medium",
+      "postings": 10,
+      "evidence": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "P008",
+        "P009",
+        "P010"
+      ]
+    },
+    {
+      "finding": "Ramp accounts for 4 matched postings.",
+      "confidence": "Low",
+      "postings": 4,
+      "evidence": [
+        "P011",
+        "P012",
+        "P013",
+        "P014"
+      ]
+    },
+    {
+      "finding": "Recognisable base pay disclosed in 14/14 postings (share 100%).",
+      "confidence": "Medium",
+      "postings": 14,
+      "evidence": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "P008",
+        "P009",
+        "P010",
+        "P011",
+        "P012",
+        "P013",
+        "P014"
+      ]
+    },
+    {
+      "finding": "Annual base midpoint median USD 255,000; middle 50% 173,375–280,500.",
+      "confidence": "Medium",
+      "postings": 14,
+      "evidence": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "P008",
+        "P009",
+        "P010",
+        "P011",
+        "P012",
+        "P013",
+        "P014"
+      ]
+    },
+    {
+      "finding": "React appears in 7 of 14 postings.",
+      "confidence": "Low",
+      "postings": 7,
+      "evidence": [
+        "P001",
+        "P003",
+        "P007",
+        "P009",
+        "P010",
+        "P012",
+        "P013"
+      ]
+    },
+    {
+      "finding": "TypeScript appears in 7 of 14 postings.",
+      "confidence": "Low",
+      "postings": 7,
+      "evidence": [
+        "P001",
+        "P002",
+        "P003",
+        "P005",
+        "P007",
+        "P009",
+        "P012"
+      ]
+    },
+    {
+      "finding": "JavaScript appears in 3 of 14 postings.",
+      "confidence": "Low",
+      "postings": 3,
+      "evidence": [
+        "P001",
+        "P002",
+        "P012"
+      ]
+    },
+    {
+      "finding": "PostgreSQL appears in 2 of 14 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence": [
+        "P003",
+        "P009"
+      ]
+    },
+    {
+      "finding": "communication appears in 2 of 14 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence": [
+        "P001",
+        "P004"
+      ]
+    }
+  ],
+  "recommendations": {
+    "title": "Software Engineer",
+    "annual_band": [
+      173375,
+      280500
+    ],
+    "skills": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "PostgreSQL",
+      "communication"
+    ]
+  },
+  "outlook": "Favourable",
+  "reason": "4 recent postings across a sample of 2 employers. Demand-only proxy; candidate supply is unobserved.",
+  "run_notes": {
+    "as_of": "2026-12-14",
+    "original_request": {
+      "role": "Software Engineer",
+      "location": "San Francisco",
+      "seniority": "",
+      "workplace": "",
+      "currency": "USD"
+    },
+    "clarifications": [],
+    "searches": [
+      {
+        "attempt": 1,
+        "titles": [
+          "Software Engineer"
+        ],
+        "location": "San Francisco",
+        "days": 90,
+        "matched": 14,
+        "cumulative": 14,
+        "tool_choice": "model"
+      }
+    ],
+    "postings_analysed": 14,
+    "target": 12,
+    "coverage": "Target reached",
+    "currency": "USD",
+    "warnings": [],
+    "assumptions": [
+      "Four employer boards; counts describe this panel only.",
+      "Publication date may reflect a refresh.",
+      "Employer-wide base salary summary may span geographic tiers. Hourly rates use 2,080 hours/year. No FX conversion.",
+      "Salary recommendation requires three comparable postings. Skills are mentions, including preferred skills."
+    ]
+  },
+  "evidence": [
+    {
+      "id": "P001",
+      "url": "https://jobs.ashbyhq.com/notion/06c2599d-4dd5-4f97-843f-7194b546f042",
+      "title": "Software Engineer, Web Infrastructure",
+      "company": "notion",
+      "location": "San Francisco, California | New York, New York",
+      "published": "2026-11-09",
+      "disclosed": true,
+      "annual_midpoint": 159000.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 150000.0,
+        "maximum": 168000.0,
+        "source": "explicit range in employer description"
+      },
+      "skills": [
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "communication",
+        "debugging"
+      ]
+    },
+    {
+      "id": "P002",
+      "url": "https://jobs.ashbyhq.com/notion/0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f",
+      "title": "Software Engineer, Collections Infra",
+      "company": "notion",
+      "location": "San Francisco, California",
+      "published": "2026-11-19",
+      "disclosed": true,
+      "annual_midpoint": 159000.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 150000.0,
+        "maximum": 168000.0,
+        "source": "explicit range in employer description"
+      },
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "backend architecture",
+        "microservices",
+        "observability"
+      ]
+    },
+    {
+      "id": "P003",
+      "url": "https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0",
+      "title": "Software Engineer, Trust & Safety",
+      "company": "notion",
+      "location": "San Francisco, California | New York, New York",
+      "published": "2026-12-03",
+      "disclosed": true,
+      "annual_midpoint": 200000.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 170000.0,
+        "maximum": 230000.0,
+        "source": "explicit range in employer description"
+      },
+      "skills": [
+        "PostgreSQL",
+        "React",
+        "TypeScript",
+        "data analysis",
+        "investigation",
+        "software engineering"
+      ]
+    },
+    {
+      "id": "P004",
+      "url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
+      "title": "Software Engineer, Infrastructure Security",
+      "company": "notion",
+      "location": "San Francisco, California | New York, New York",
+      "published": "2026-12-07",
+      "disclosed": true,
+      "annual_midpoint": 255000.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 230000.0,
+        "maximum": 280000.0,
+        "source": "explicit range in employer description"
+      },
+      "skills": [
+        "AWS",
+        "communication",
+        "identity and access management",
+        "infrastructure development",
+        "secrets management",
+        "security architecture"
+      ]
+    },
+    {
+      "id": "P005",
+      "url": "https://jobs.ashbyhq.com/notion/8c0bf773-e536-45c9-9a6c-8ee478148cc8",
+      "title": "Software Engineer, Developer Platform",
+      "company": "notion",
+      "location": "San Francisco, California | New York, New York",
+      "published": "2026-10-19",
+      "disclosed": true,
+      "annual_midpoint": 164500.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 150000.0,
+        "maximum": 179000.0,
+        "source": "explicit range in employer description"
+      },
+      "skills": [
+        "TypeScript",
+        "data science",
+        "integration infrastructure",
+        "mcp tools",
+        "user research"
+      ]
+    },
+    {
+      "id": "P006",
+      "url": "https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de",
+      "title": "Staff Software Engineer, AI Agents",
+      "company": "notion",
+      "location": "San Francisco, California | New York, New York",
+      "published": "2026-11-25",
+      "disclosed": true,
+      "annual_midpoint": 325500.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 299000.0,
+        "maximum": 352000.0,
+        "source": "explicit range in employer description"
+      },
+      "skills": [
+        "agent harness",
+        "knowledge",
+        "search"
+      ]
+    },
+    {
+      "id": "P007",
+      "url": "https://jobs.ashbyhq.com/notion/d82a0b31-59b8-4699-ae8d-6fb3fe47518c",
+      "title": "Software Engineer, Mobile Core (Android)",
+      "company": "notion",
+      "location": "San Francisco, California",
+      "published": "2026-10-01",
+      "disclosed": true,
+      "annual_midpoint": 159000.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 150000.0,
+        "maximum": 168000.0,
+        "source": "explicit range in employer description"
+      },
+      "skills": [
+        "React",
+        "Rust",
+        "TypeScript",
+        "jetpack compose",
+        "kotlin",
+        "mobile ai"
+      ]
+    },
+    {
+      "id": "P008",
+      "url": "https://jobs.ashbyhq.com/notion/e9bf7ffa-9cf2-4360-a2e4-e9fa66859927",
+      "title": "Software Engineer, Data Platform Foundations Lead",
+      "company": "notion",
+      "location": "San Francisco, California",
+      "published": "2026-09-21",
+      "disclosed": true,
+      "annual_midpoint": 307500.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 281000.0,
+        "maximum": 334000.0,
+        "source": "explicit range in employer description"
+      },
+      "skills": [
+        "ai",
+        "data engineering",
+        "data product",
+        "infrastructure",
+        "search",
+        "security"
+      ]
+    },
+    {
+      "id": "P009",
+      "url": "https://jobs.ashbyhq.com/notion/ead663e3-3eb2-4e0e-97e5-86820062dd68",
+      "title": "Software Engineer, User Database Infrastructure",
+      "company": "notion",
+      "location": "San Francisco, California",
+      "published": "2026-09-16",
+      "disclosed": true,
+      "annual_midpoint": 293000.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 234000.0,
+        "maximum": 352000.0,
+        "source": "explicit range in employer description"
+      },
+      "skills": [
+        "Go",
+        "PostgreSQL",
+        "React",
+        "TypeScript",
+        "node.js"
+      ]
+    },
+    {
+      "id": "P010",
+      "url": "https://jobs.ashbyhq.com/notion/f524ef6b-6a8a-4d73-b7ff-eac85bd6c887",
+      "title": "Software Engineer, Growth",
+      "company": "notion",
+      "location": "San Francisco, California | New York, New York",
+      "published": "2026-11-04",
+      "disclosed": true,
+      "annual_midpoint": 287500.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 255000.0,
+        "maximum": 320000.0,
+        "source": "explicit range in employer description"
+      },
+      "skills": [
+        "React",
+        "a/b tests",
+        "growth engineering"
+      ]
+    },
+    {
+      "id": "P011",
+      "url": "https://jobs.ashbyhq.com/ramp/09360e92-fc95-4ba6-9611-dfefd60b13ce",
+      "title": "Software Engineer, Forward Deployed, Enterprise Product",
+      "company": "ramp",
+      "location": "New York, NY (HQ) | San Francisco, CA",
+      "published": "2026-10-22",
+      "disclosed": true,
+      "annual_midpoint": 259500.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 189000.0,
+        "maximum": 330000.0,
+        "source": "structured employer range"
+      },
+      "skills": [
+        "agents",
+        "software engineering"
+      ]
+    },
+    {
+      "id": "P012",
+      "url": "https://jobs.ashbyhq.com/ramp/6511d68f-b65d-4499-962f-7e2f75eabe3f",
+      "title": "Software Engineer, Frontend",
+      "company": "ramp",
+      "location": "New York, NY (HQ) | Remote (Canada) | San Francisco, CA | Remote (US) | Miami, FL",
+      "published": "2026-11-04",
+      "disclosed": true,
+      "annual_midpoint": 255000.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 200000.0,
+        "maximum": 310000.0,
+        "source": "structured employer range"
+      },
+      "skills": [
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "frontend engineering",
+        "vite",
+        "web performance"
+      ]
+    },
+    {
+      "id": "P013",
+      "url": "https://jobs.ashbyhq.com/ramp/7cd46077-05fe-4cd7-816f-5528638342f1",
+      "title": "Software Engineer, Frontend, Growth",
+      "company": "ramp",
+      "location": "New York, NY (HQ) | San Francisco, CA",
+      "published": "2026-09-21",
+      "disclosed": true,
+      "annual_midpoint": 255000.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 200000.0,
+        "maximum": 310000.0,
+        "source": "structured employer range"
+      },
+      "skills": [
+        "React",
+        "cms",
+        "component library",
+        "css",
+        "design-to-code workflows",
+        "next.js",
+        "responsive design",
+        "seo",
+        "tailwind",
+        "web animations"
+      ]
+    },
+    {
+      "id": "P014",
+      "url": "https://jobs.ashbyhq.com/ramp/c0a71032-1efb-40dc-b1e8-aa0f30cd5961",
+      "title": "Software Engineer, Backend, Accounting",
+      "company": "ramp",
+      "location": "New York, NY (HQ) | San Francisco, CA",
+      "published": "2026-10-21",
+      "disclosed": true,
+      "annual_midpoint": 226000.0,
+      "source_range": {
+        "currency": "USD",
+        "period": "1 YEAR",
+        "minimum": 172000.0,
+        "maximum": 280000.0,
+        "source": "structured employer range"
+      },
+      "skills": [
+        "apis",
+        "asynchronous workflows",
+        "backend services",
+        "data models",
+        "system design"
+      ]
+    }
+  ]
+}

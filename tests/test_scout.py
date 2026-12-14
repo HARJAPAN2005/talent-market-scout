@@ -184,3 +184,16 @@ def test_prose_pay_requires_currency_and_period():
     assert disclosed and midpoint == 120000 and raw.minimum == 100000
     for variant in [text.replace("per year", ""), text.replace("New York", "Sydney")]:
         assert source.pay({"descriptionPlain": variant}, "USD") == (True, None, None)
+
+
+def test_independent_paused_threads(monkeypatch):
+    monkeypatch.setattr(source, "search", lambda *args: ([row(0)], []))
+    flow = graph.build(Model())
+    first, a = run(flow, "Engineer", "New York", "first")
+    second, b = run(flow, "Analyst", "Texas", "second")
+    assert "location" not in first["__interrupt__"][0].value
+    assert "location" in second["__interrupt__"][0].value
+    done = flow.invoke(Command(resume={"role": "Software Engineer"}), a)
+    assert done["brief"]["run_notes"]["original_request"]["location"] == "New York"
+    paused = flow.get_state(b)
+    assert paused.next == ("clarify",) and paused.values["history"] == []

@@ -234,9 +234,17 @@ def report(s, skills, errors):
         if n
         else "Provisional lowest-demand category; zero observations leave actual hiring difficulty unknown."
     )
+    pay_summary = (
+        f"Across {len(paid)} comparable ranges, the median advertised base midpoint was "
+        f"{s['currency']} {percentile(values, 0.5):,} per year."
+        if values
+        else f"No comparable annual base range in {s['currency']} was available."
+    )
+    if 0 < n < 10:
+        reason = "Thin evidence. " + reason
     return Brief(
         summary=f"The panel returned {n} distinct {s['role']} postings for {s['location']} across {len(employers)} employers. "
-        f"{len(paid)} supplied comparable annual base pay in {s['currency']}.",
+        + pay_summary,
         insights=insights,
         recommendations=Recommendations(title=s["role"], annual_band=band, skills=top),
         outlook=outlook,

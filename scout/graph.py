@@ -129,13 +129,23 @@ def route_evidence(state):
 
 def build(model=None):
     load_dotenv()
-    model = model or ChatOllama(
-        model=os.getenv("OLLAMA_MODEL", "qwen2.5:3b"),
-        base_url=os.getenv("OLLAMA_BASE_URL", "http://127.0.0.1:11434"),
-        temperature=0,
-        num_ctx=8192,
-        client_kwargs={"timeout": 180},
-    )
+    if model is None:
+        if os.getenv("LLM_PROVIDER", "google") == "google":
+            from langchain_google_genai import ChatGoogleGenerativeAI
+
+            model = ChatGoogleGenerativeAI(
+                model=os.getenv("GOOGLE_MODEL", "gemini-3.1-flash-lite"),
+                timeout=90,
+                max_retries=1,
+            )
+        else:
+            model = ChatOllama(
+                model=os.getenv("OLLAMA_MODEL", "qwen2.5:3b"),
+                base_url=os.getenv("OLLAMA_BASE_URL", "http://127.0.0.1:11434"),
+                temperature=0,
+                num_ctx=8192,
+                client_kwargs={"timeout": 180},
+            )
 
     def plan(s):
         return {"days": (90, 180, 365)[len(s["searches"])]}
